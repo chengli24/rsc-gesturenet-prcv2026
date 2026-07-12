@@ -168,20 +168,6 @@ The supplementary PDF can be downloaded directly from:
 
 It includes protocol safeguards, statistical checks, deployment cost, residual-error analysis, robustness details, and baseline-reimplementation notes.
 
-## Citation
-
-If this repository is useful for your research, please cite:
-
-```bibtex
-@inproceedings{li2026rscgesturenet,
-  title     = {RSC-GestureNet: Reliability-Aware Selective Causal Recognition of Chinese Traffic Police Gestures},
-  author    = {Li, Cheng and Gao, Renjun and Fu, Boyi},
-  booktitle = {Proceedings of the Pattern Recognition and Computer Vision Conference},
-  year      = {2026},
-  note      = {PRCV 2026 Oral}
-}
-```
-
 ## License
 
 This project is released under the MIT License. Dataset access and third-party data usage must follow the licenses and terms of the original data providers.
