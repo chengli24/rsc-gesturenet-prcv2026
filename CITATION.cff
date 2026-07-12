@@ -4,10 +4,13 @@ title: "RSC-GestureNet: Reliability-Aware Selective Causal Recognition of Chines
 authors:
   - family-names: Li
     given-names: Cheng
+    affiliation: "Academy of Interdisciplinary Studies, The Hong Kong University of Science and Technology, Hong Kong SAR, China"
   - family-names: Gao
     given-names: Renjun
+    affiliation: "Faculty of Innovation Engineering, Macau University of Science and Technology, Macao SAR, China"
   - family-names: Fu
     given-names: Boyi
+    affiliation: "Faculty of Innovation Engineering, Macau University of Science and Technology, Macao SAR, China"
 year: 2026
 license: MIT
 preferred-citation:
@@ -16,10 +19,13 @@ preferred-citation:
   authors:
     - family-names: Li
       given-names: Cheng
+      affiliation: "Academy of Interdisciplinary Studies, The Hong Kong University of Science and Technology, Hong Kong SAR, China"
     - family-names: Gao
       given-names: Renjun
+      affiliation: "Faculty of Innovation Engineering, Macau University of Science and Technology, Macao SAR, China"
     - family-names: Fu
       given-names: Boyi
+      affiliation: "Faculty of Innovation Engineering, Macau University of Science and Technology, Macao SAR, China"
   conference:
     name: "Pattern Recognition and Computer Vision Conference"
   year: 2026

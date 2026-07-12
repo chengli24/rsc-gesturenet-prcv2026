@@ -11,6 +11,15 @@ RSC-GestureNet is a lightweight causal recognition framework for Chinese traffic
 
 ![RSC-GestureNet framework](assets/framework.png)
 
+## Authors and Affiliations
+
+- Cheng Li<sup>1</sup>
+- Renjun Gao<sup>2</sup>
+- Boyi Fu<sup>2</sup>
+
+<sup>1</sup> Academy of Interdisciplinary Studies, The Hong Kong University of Science and Technology, Hong Kong SAR, China  
+<sup>2</sup> Faculty of Innovation Engineering, Macau University of Science and Technology, Macao SAR, China
+
 ## Highlights
 
 - **Reliability-aware pose modeling:** low-confidence or unstable joints are down-weighted during graph reasoning.
