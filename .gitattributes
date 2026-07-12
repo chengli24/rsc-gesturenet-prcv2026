@@ -1,0 +1,7 @@
+*.pt binary
+*.pth binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.npz binary

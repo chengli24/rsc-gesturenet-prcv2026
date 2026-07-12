@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the PRCV 2026 Oral paper."
+title: "RSC-GestureNet: Reliability-Aware Selective Causal Recognition of Chinese Traffic Police Gestures"
+authors:
+  - family-names: Li
+    given-names: Cheng
+  - family-names: Gao
+    given-names: Renjun
+  - family-names: Fu
+    given-names: Boyi
+year: 2026
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "RSC-GestureNet: Reliability-Aware Selective Causal Recognition of Chinese Traffic Police Gestures"
+  authors:
+    - family-names: Li
+      given-names: Cheng
+    - family-names: Gao
+      given-names: Renjun
+    - family-names: Fu
+      given-names: Boyi
+  conference:
+    name: "Pattern Recognition and Computer Vision Conference"
+  year: 2026
+  notes: "PRCV 2026 Oral"

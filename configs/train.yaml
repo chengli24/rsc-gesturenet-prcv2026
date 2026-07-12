@@ -1,0 +1,20 @@
+seed: 20260523
+num_classes: 9
+num_joints: 17
+window: 32
+stride: 4
+batch_size: 96
+epochs: 26
+lr: 0.001
+weight_decay: 0.0005
+hidden: 96
+dropout: 0.12
+rgb_dim: 12
+validation:
+  val_ratio: 0.18
+loss:
+  label_smoothing: 0.025
+  danger_weight: 0.18
+  boundary_weight: 0.12
+  reliability_weight: 0.02
+
