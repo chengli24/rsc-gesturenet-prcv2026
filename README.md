@@ -1,7 +1,8 @@
 # RSC-GestureNet
 
 **Reliability-Aware Selective Causal Recognition of Chinese Traffic Police Gestures**  
-**🏆Best Student Paper Award**  
+
+**🏆PRCV Best Student Paper Award**  
 **PRCV 2026 Oral**  
 This repository contains the official code release, pretrained model weights, and supplementary material for our PRCV 2026 Oral paper:
 
